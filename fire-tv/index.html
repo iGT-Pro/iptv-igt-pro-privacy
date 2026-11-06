@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="robots" content="index,follow">
+  <meta name="description" content="Deutsch / English: IPTV iGT Pro mit Downloader auf einem kompatiblen Fire TV Stick installieren. / Install IPTV iGT Pro on a compatible Fire TV Stick with Downloader.">
+  <title>IPTV iGT Pro auf Fire TV Stick installieren</title>
+  <style>
+    :root{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#223047;background:#f5f7fb;line-height:1.7}
+    *{box-sizing:border-box}body{margin:0}a{color:#185abc;text-underline-offset:3px}a:hover{color:#0b3b86}a:focus-visible{outline:3px solid #eebc43;outline-offset:3px}
+    header{background:#152641;color:#fff;padding:58px 24px 48px}.wrap{max-width:840px;margin:auto}.eyebrow{letter-spacing:.12em;text-transform:uppercase;font-weight:700;font-size:.75rem;color:#bfd8ff}h1{font-size:clamp(2rem,5vw,3rem);line-height:1.15;margin:.65rem 0}header p{color:#d7e3f6;max-width:690px;margin:.8rem 0 0}
+    main{max-width:890px;margin:-16px auto 48px;padding:0 20px}.paper{background:#fff;border:1px solid #e1e6ef;border-radius:15px;box-shadow:0 6px 28px #1025400d;padding:clamp(22px,5vw,54px)}h2{font-size:1.3rem;line-height:1.35;margin:2.1rem 0 .7rem;color:#162940}h2:first-of-type{margin-top:0}h3{font-size:1.02rem;margin:1.4rem 0 .4rem;color:#162940}p,li{font-size:.98rem}ul,ol{padding-left:1.5rem}li{margin:.45rem 0}li::marker{font-weight:700;color:#185abc}.meta{font-size:.86rem;color:#59687a;margin-bottom:1.6rem}
+    .note{background:#f1f5fa;border-left:4px solid #4d7fb6;border-radius:8px;padding:14px 18px;margin:1.25rem 0}.important{background:#fff5e8;border-left-color:#b46b19}.note p{margin:.2rem 0}.download-box{background:#edf7fa;border:1px solid #cae4ea;border-radius:12px;padding:22px;margin:1.25rem 0}.download-box p{margin:.3rem 0}.code{display:inline-block;background:#152641;color:#fff;font-size:clamp(2rem,6vw,3rem);font-weight:800;letter-spacing:.1em;line-height:1.2;border-radius:10px;padding:12px 20px;margin:.4rem 0}.url{overflow-wrap:anywhere;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.88rem}.download{display:inline-block;background:#176fa2;color:#fff;border-radius:9px;padding:10px 17px;font-weight:700;text-decoration:none;margin:.6rem 0}.download:hover{background:#125777;color:#fff}.steps{counter-reset:step;list-style:none;padding:0}.steps>li{position:relative;padding:0 0 1.1rem 3.5rem;margin:1.5rem 0;border-bottom:1px solid #e4eaf1}.steps>li:last-child{border-bottom:0;padding-bottom:0}.steps>li::before{counter-increment:step;content:counter(step);position:absolute;left:0;top:0;width:2.35rem;height:2.35rem;border-radius:50%;background:#dcebf9;color:#163d69;display:grid;place-items:center;font-weight:800}.steps h3{margin:0 0 .4rem}.steps p{margin:.45rem 0}.steps ul{margin:.5rem 0}.path{font-weight:650;color:#162940}.small{font-size:.88rem;color:#59687a}.toc{display:flex;gap:.5rem 1rem;flex-wrap:wrap;margin:1.3rem 0 1.5rem}.toc a{font-size:.91rem}footer{text-align:center;font-size:.85rem;color:#59687a;padding:0 20px 38px}
+    .language-switch{display:flex;gap:9px;margin-top:22px;flex-wrap:wrap}.language-switch button{border:1px solid #c7d7ee;border-radius:9px;background:#273e60;color:#fff;padding:9px 17px;font:inherit;cursor:pointer}.language-switch button[aria-pressed="true"]{background:#fff;color:#162940;font-weight:700}.language-switch button:focus-visible{outline:3px solid #eebc43;outline-offset:3px}[hidden]{display:none!important}
+    @media(max-width:520px){.steps>li{padding-left:3rem}.code{letter-spacing:.06em}.paper{padding:22px}.toc{display:block}.toc a{display:block;margin:.25rem 0}}
+    @media print{header{background:#fff;color:#152641;padding:15px 0}header p,.eyebrow{color:#444}main{margin:0;max-width:100%;padding:0}.paper{box-shadow:none;border:0;padding:0}.download-box,.note{break-inside:avoid}footer{padding:10px}.language-switch{display:none}}
+  </style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="eyebrow">IPTV iGT Pro · Fire TV</div>
+  <h1 id="page-title">App auf einem Fire TV Stick installieren</h1>
+  <p id="page-intro">Diese Anleitung führt Sie vom Amazon Appstore über Downloader bis zum ersten Start von IPTV iGT Pro. Sie benötigen dafür keinen Computer.</p>
+  <nav class="language-switch" aria-label="Language / Sprache"><button type="button" id="btn-de" aria-pressed="true" onclick="setLanguage('de')">Deutsch</button><button type="button" id="btn-en" aria-pressed="false" onclick="setLanguage('en')">English</button></nav>
+</div></header>
+<main><article class="paper" id="guide-de" lang="de">
+  <p class="meta"><strong>Stand:</strong> November 2026 · <strong>Benötigt:</strong> Fire TV Stick mit Android-basiertem Fire OS, Internetverbindung und Fernbedienung</p>
+  <div class="note important"><p><strong>Zuerst das Gerät prüfen:</strong> Diese Datei ist eine Android-APK und funktioniert nur auf Fire-TV-Geräten mit Android-basiertem <strong>Fire OS</strong>. Sie ist nicht für <strong>Vega OS</strong> geeignet, etwa auf dem Fire TV Stick 4K Select (2025) und bestimmten neueren Stick-Modellen. Prüfen Sie unter <span class="path">Einstellungen → Mein Fire TV → Info</span> das Modell und Betriebssystem. Auf einem Vega-OS-Gerät helfen die folgenden Installationsschritte für diese APK nicht weiter.</p></div>
+  <nav class="toc" aria-label="Abschnitte"><a href="#vorbereitung">Vorbereitung</a><a href="#anleitung">Installation</a><a href="#start">Erster Start</a><a href="#probleme">Hilfe bei Problemen</a></nav>
+
+  <h2 id="vorbereitung">Was Sie vorab benötigen</h2>
+  <ul>
+    <li>Ein kompatibles Fire-TV-Gerät mit Fire OS, das mit dem Internet verbunden und bei einem Amazon-Konto angemeldet ist.</li>
+    <li>Die kostenlose App <strong>Downloader</strong> aus dem Amazon Appstore.</li>
+    <li>Ausreichend freien Speicherplatz für den APK-Download und die Installation.</li>
+    <li>Für die spätere Nutzung eine eigene M3U-Playlist oder Zugangsdaten zu einem kompatiblen Xtream-Dienst. IPTV iGT Pro enthält keine Sender, Filme, Serien oder Abonnements.</li>
+  </ul>
+  <div class="download-box">
+    <p><strong>Im Downloader eingeben:</strong></p>
+    <div class="code" aria-label="Downloader-Code 7633405">7633405</div>
+    <p>Alternativ die vollständige APK-Adresse:</p>
+    <p class="url">https://github.com/iGT-Pro/iptv-igt-pro-privacy/releases/download/Fire-TV-App/IPTV-iGT-Pro-Android.apk</p>
+    <p><a class="download" href="https://github.com/iGT-Pro/iptv-igt-pro-privacy/releases/download/Fire-TV-App/IPTV-iGT-Pro-Android.apk">APK direkt herunterladen</a></p>
+    <p class="small">Der Code ist eine Eingabehilfe für Downloader. Wenn er ein anderes Ziel oder eine andere Datei öffnet, brechen Sie ab und verwenden Sie die vollständige Adresse.</p>
+  </div>
+
+  <h2 id="anleitung">Schritt für Schritt installieren</h2>
+  <ol class="steps">
+    <li><h3>Downloader aus dem Amazon Appstore installieren</h3><p>Drücken Sie auf der Fernbedienung <strong>Home</strong>. Öffnen Sie die Suche (Lupe) und geben Sie <strong>Downloader</strong> ein. Wählen Sie die App <strong>Downloader</strong> von <strong>AFTVnews</strong> im Amazon Appstore und dann <strong>Herunterladen</strong> oder <strong>Beziehen</strong>. Öffnen Sie Downloader nach der Installation. Bestätigen Sie gegebenenfalls die Berechtigung zum Speichern heruntergeladener Dateien.</p></li>
+    <li><h3>Entwickleroptionen sichtbar machen</h3><p>Öffnen Sie auf dem Fire TV <span class="path">Einstellungen → Mein Fire TV → Info</span> (manchmal <em>Gerät &amp; Software</em> statt <em>Mein Fire TV</em>). Markieren Sie in der Liste den <strong>Gerätenamen</strong> und drücken Sie die mittlere Auswahltaste der Fernbedienung <strong>siebenmal</strong>. Wenn die Entwickleroptionen bereits sichtbar sind, ist dieser Schritt nicht nötig. Gehen Sie mit <strong>Zurück</strong> eine Ebene zurück.</p><p class="small">Die Menünamen können je nach Fire-OS-Version leicht abweichen.</p></li>
+    <li><h3>Installation durch Downloader erlauben</h3><p>Öffnen Sie <span class="path">Einstellungen → Mein Fire TV → Entwickleroptionen → Unbekannte Apps installieren</span>. Wählen Sie <strong>Downloader</strong> und stellen Sie die Freigabe auf <strong>Ein</strong>. Auf älteren Fire-OS-Versionen heißt die Option möglicherweise <strong>Apps aus unbekannten Quellen</strong> und ist ein allgemeiner Schalter. Für die Installation mit Downloader müssen Sie <strong>ADB-Debugging nicht aktivieren</strong>.</p><p>Falls Downloader in der Liste noch nicht erscheint, starten Sie die App einmal, kehren Sie danach in die Entwickleroptionen zurück und prüfen Sie die Liste erneut.</p></li>
+    <li><h3>APK herunterladen</h3><p>Öffnen Sie <strong>Downloader</strong>, wählen Sie das Eingabefeld auf der Startseite und tippen Sie <strong>7633405</strong> ein. Bestätigen Sie mit <strong>Go</strong>. Alternativ geben Sie die oben angegebene vollständige HTTPS-Adresse ein. Warten Sie, bis die Datei <code>IPTV-iGT-Pro-Android.apk</code> heruntergeladen ist. Der Download kann je nach Verbindung etwas dauern.</p></li>
+    <li><h3>Installation bestätigen</h3><p>Nach dem Download sollte der Android-Installationsdialog erscheinen. Wählen Sie <strong>Installieren</strong> und warten Sie auf die Bestätigung. Falls stattdessen eine Meldung erscheint, dass Downloader keine Apps installieren darf, öffnen Sie über diese Meldung die Einstellungen, erlauben Sie <strong>Downloader</strong> als Installationsquelle und gehen Sie zum Installationsdialog zurück.</p></li>
+    <li><h3>App öffnen und APK aufräumen</h3><p>Wählen Sie <strong>Öffnen</strong>, um IPTV iGT Pro zu starten. Wenn Sie <strong>Fertig</strong> wählen, finden Sie die App später unter <strong>Meine Apps</strong> beziehungsweise <strong>Alle Apps</strong> oder unter <span class="path">Einstellungen → Anwendungen → Installierte Apps verwalten</span>. Downloader kann anschließend fragen, ob die heruntergeladene APK gelöscht werden soll. Das ist nach erfolgreicher Installation möglich und entfernt <strong>nicht</strong> die installierte App.</p></li>
+  </ol>
+
+  <h2 id="start">Beim ersten Start</h2>
+  <p>Fügen Sie in IPTV iGT Pro Ihre eigene M3U-Adresse oder einen kompatiblen Xtream-Zugang als Profil hinzu. Für die Eingabe verwenden Sie die Bildschirmtastatur und die Auswahltaste der Fernbedienung. Navigieren Sie mit den Richtungstasten; <strong>Zurück</strong> schließt die aktuelle Ansicht. Verwenden Sie nur Medienquellen, zu deren Nutzung Sie berechtigt sind.</p>
+  <p>Wenn Sie die Installationsfreigabe nicht mehr benötigen, können Sie unter <span class="path">Entwickleroptionen → Unbekannte Apps installieren</span> den Schalter für Downloader wieder ausschalten. Die bereits installierte App bleibt nutzbar.</p>
+
+  <h2 id="probleme">Hilfe bei Problemen</h2>
+  <h3>„Entwickleroptionen“ oder „Unbekannte Apps installieren“ fehlt</h3>
+  <p>Prüfen Sie, ob Sie unter <strong>Info</strong> wirklich den Gerätenamen siebenmal ausgewählt haben. Suchen Sie auch nach <strong>Apps aus unbekannten Quellen</strong>. Wenn das Gerät <strong>Vega OS</strong> verwendet, ist diese Android-APK nicht kompatibel.</p>
+  <h3>Downloader zeigt keine Installationsfreigabe oder keinen Installationsdialog</h3>
+  <p>Starten Sie Downloader erneut, prüfen Sie seine Dateiberechtigung und die Freigabe unter <strong>Unbekannte Apps installieren</strong>. Öffnen Sie in Downloader gegebenenfalls den Bereich <strong>Files</strong> und wählen Sie die heruntergeladene APK dort aus.</p>
+  <h3>„App nicht installiert“</h3>
+  <p>Prüfen Sie freien Speicher, Gerätetyp und ob der Download vollständig ist. Eine bereits installierte Version mit anderer Signatur kann ein Update verhindern. Deinstallieren Sie eine vorhandene Version nicht vorschnell: Dabei können lokal gespeicherte Profile, Favoriten und Wiedergabepositionen verloren gehen.</p>
+  <h3>Der Code oder Download funktioniert nicht</h3>
+  <p>Versuchen Sie die vollständige HTTPS-Adresse aus dem Kasten oben. Achten Sie darauf, dass die geladene Datei <code>IPTV-iGT-Pro-Android.apk</code> heißt und vom angegebenen GitHub-Release stammt. Prüfen Sie außerdem die Internetverbindung des Fire TV.</p>
+
+  <div class="note"><p><strong>Quellen für die Gerätehinweise:</strong> <a href="https://developer.amazon.com/docs/fire-tv/connecting-adb-to-device.html">Amazon: Entwickleroptionen und unbekannte Quellen</a> · <a href="https://developer.amazon.com/docs/fire-tv/fire-os-overview.html">Amazon: Fire-OS- und Vega-OS-Geräte</a>. Die Menüs können sich mit Systemupdates ändern.</p></div>
+</article>
+<article class="paper" id="guide-en" lang="en" hidden>
+  <p class="meta"><strong>Updated:</strong> November 2026 · <strong>You need:</strong> a Fire TV Stick running Android-based Fire OS, an internet connection, and the remote control</p>
+  <div class="note important"><p><strong>Check your device first:</strong> This file is an Android APK and works only on Fire TV devices running Android-based <strong>Fire OS</strong>. It is not suitable for <strong>Vega OS</strong>, which is used by the Fire TV Stick 4K Select (2025) and certain newer Stick models. Check the model and operating system under <span class="path">Settings → My Fire TV → About</span>. The installation steps below cannot make this APK work on a Vega OS device.</p></div>
+  <nav class="toc" aria-label="Sections"><a href="#requirements-en">Before you begin</a><a href="#installation-en">Installation</a><a href="#first-start-en">First launch</a><a href="#troubleshooting-en">Troubleshooting</a></nav>
+
+  <h2 id="requirements-en">What you need</h2>
+  <ul>
+    <li>A compatible Fire TV device running Fire OS, connected to the internet and signed in to an Amazon account.</li>
+    <li>The free <strong>Downloader</strong> app from the Amazon Appstore.</li>
+    <li>Enough free storage for the APK download and installation.</li>
+    <li>To use the app afterwards, your own M3U playlist or credentials for a compatible Xtream service. IPTV iGT Pro does not include channels, movies, series, or subscriptions.</li>
+  </ul>
+  <div class="download-box">
+    <p><strong>Enter this in Downloader:</strong></p>
+    <div class="code" aria-label="Downloader code 7633405">7633405</div>
+    <p>Or enter the full APK address:</p>
+    <p class="url">https://github.com/iGT-Pro/iptv-igt-pro-privacy/releases/download/Fire-TV-App/IPTV-iGT-Pro-Android.apk</p>
+    <p><a class="download" href="https://github.com/iGT-Pro/iptv-igt-pro-privacy/releases/download/Fire-TV-App/IPTV-iGT-Pro-Android.apk">Download the APK directly</a></p>
+    <p class="small">The code is a shortcut for Downloader. If it opens a different destination or file, stop and use the full address instead.</p>
+  </div>
+
+  <h2 id="installation-en">Step-by-step installation</h2>
+  <ol class="steps">
+    <li><h3>Install Downloader from the Amazon Appstore</h3><p>Press <strong>Home</strong> on the remote. Open Search (the magnifying glass) and enter <strong>Downloader</strong>. Select the <strong>Downloader</strong> app by <strong>AFTVnews</strong> in the Amazon Appstore, then choose <strong>Download</strong> or <strong>Get</strong>. Open Downloader after installation. If asked, allow it to save downloaded files.</p></li>
+    <li><h3>Make Developer Options visible</h3><p>On your Fire TV, open <span class="path">Settings → My Fire TV → About</span> (some devices show <em>Device &amp; Software</em> instead of <em>My Fire TV</em>). Highlight the <strong>device name</strong> in the list and press the remote's centre Select button <strong>seven times</strong>. If Developer Options are already visible, skip this step. Press <strong>Back</strong> once.</p><p class="small">Menu names can vary slightly between Fire OS versions.</p></li>
+    <li><h3>Allow Downloader to install apps</h3><p>Open <span class="path">Settings → My Fire TV → Developer Options → Install Unknown Apps</span>. Select <strong>Downloader</strong> and turn its permission <strong>On</strong>. On older Fire OS versions, the setting may be called <strong>Apps from Unknown Sources</strong> and work as a single switch. You <strong>do not need ADB Debugging</strong> to install an app with Downloader.</p><p>If Downloader is not listed yet, open it once, return to Developer Options, and check again.</p></li>
+    <li><h3>Download the APK</h3><p>Open <strong>Downloader</strong>, select the entry field on its home screen, and type <strong>7633405</strong>. Choose <strong>Go</strong>. Alternatively, enter the full HTTPS address shown above. Wait for <code>IPTV-iGT-Pro-Android.apk</code> to finish downloading. This may take a little while, depending on your connection.</p></li>
+    <li><h3>Confirm installation</h3><p>The Android installer should appear after the download. Choose <strong>Install</strong> and wait for confirmation. If Fire TV says Downloader is not allowed to install apps, open Settings from that message, allow <strong>Downloader</strong> as an installation source, and return to the installer.</p></li>
+    <li><h3>Open the app and remove the downloaded file</h3><p>Choose <strong>Open</strong> to launch IPTV iGT Pro. If you choose <strong>Done</strong>, you can find it later under <strong>Your Apps</strong> or <strong>All Apps</strong>, or at <span class="path">Settings → Applications → Manage Installed Applications</span>. Downloader may then ask whether to delete the downloaded APK. You can delete that file after a successful installation; this <strong>does not</strong> remove the installed app.</p></li>
+  </ol>
+
+  <h2 id="first-start-en">When you first open the app</h2>
+  <p>Add your own M3U address or compatible Xtream credentials as a profile in IPTV iGT Pro. Use the on-screen keyboard and the remote's Select button to enter details. Navigate with the directional buttons; <strong>Back</strong> closes the current view. Use only media sources you are authorized to access.</p>
+  <p>If you no longer need the installation permission, you can turn Downloader off again under <span class="path">Developer Options → Install Unknown Apps</span>. The app you installed will continue to work.</p>
+
+  <h2 id="troubleshooting-en">Troubleshooting</h2>
+  <h3>“Developer Options” or “Install Unknown Apps” is missing</h3>
+  <p>Make sure you selected the device name under <strong>About</strong> seven times. Also look for <strong>Apps from Unknown Sources</strong>. If your device runs <strong>Vega OS</strong>, this Android APK is not compatible.</p>
+  <h3>Downloader has no install permission or no installer appears</h3>
+  <p>Restart Downloader, check its file permission, and check <strong>Install Unknown Apps</strong>. If necessary, open <strong>Files</strong> in Downloader and select the downloaded APK there.</p>
+  <h3>“App not installed”</h3>
+  <p>Check free storage, device type, and whether the download completed. An installed version signed with a different key can prevent an update. Do not uninstall an existing version without considering the consequences: locally stored profiles, favorites, and playback positions may be lost.</p>
+  <h3>The code or download does not work</h3>
+  <p>Try the full HTTPS address in the box above. Make sure the downloaded file is called <code>IPTV-iGT-Pro-Android.apk</code> and comes from the specified GitHub release. Check your Fire TV's internet connection as well.</p>
+
+  <div class="note"><p><strong>Sources for device instructions:</strong> <a href="https://developer.amazon.com/docs/fire-tv/connecting-adb-to-device.html">Amazon: Developer Options and unknown sources</a> · <a href="https://developer.amazon.com/docs/fire-tv/fire-os-overview.html">Amazon: Fire OS and Vega OS devices</a>. Menus may change with system updates.</p></div>
+</article></main>
+<footer>IPTV iGT Pro</footer>
+<script>
+(function () {
+  window.setLanguage = function (lang) {
+    if (lang !== 'de' && lang !== 'en') lang = 'en';
+    document.documentElement.lang = lang;
+    document.getElementById('guide-de').hidden = lang !== 'de';
+    document.getElementById('guide-en').hidden = lang !== 'en';
+    document.getElementById('btn-de').setAttribute('aria-pressed', String(lang === 'de'));
+    document.getElementById('btn-en').setAttribute('aria-pressed', String(lang === 'en'));
+    document.getElementById('page-title').textContent = lang === 'de' ? 'App auf einem Fire TV Stick installieren' : 'Install the app on a Fire TV Stick';
+    document.getElementById('page-intro').textContent = lang === 'de'
+      ? 'Diese Anleitung führt Sie vom Amazon Appstore über Downloader bis zum ersten Start von IPTV iGT Pro. Sie benötigen dafür keinen Computer.'
+      : 'This guide takes you from the Amazon Appstore through Downloader to your first launch of IPTV iGT Pro. No computer is needed.';
+    document.title = (lang === 'de' ? 'IPTV iGT Pro auf Fire TV Stick installieren' : 'Install IPTV iGT Pro on a Fire TV Stick');
+  };
+  var requested = new URLSearchParams(location.search).get('lang');
+  var initial = requested === 'en' || requested === 'de' ? requested : (/^de\b/i.test(navigator.language || '') ? 'de' : 'en');
+  window.setLanguage(initial);
+}());
+</script>
+</body>
+</html>
